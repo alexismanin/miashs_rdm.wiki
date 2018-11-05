@@ -8,7 +8,7 @@ Skyscanner (vols) : https://rapidapi.com/skyscanner/api/Skyscanner%20Flight%20Se
 
 Villes : https://rapidapi.com/andruxnet/api/World%20Cities (Idriss)
 
-YahooMétéo : https://rapidapi.com/dimashirokov/api/YahooWeatherAPI (Alexis)
+YahooMétéo : https://rapidapi.com/dimashirokov/api/YahooWeatherAPI (AlexisD)
 
 Booking (hébergement) : https://developers.booking.com/api/index.html (Maryse)
 
@@ -18,7 +18,7 @@ Trip Advisor : https://developer-tripadvisor.com/content-api/ (Alexis)
 
 Flixbus API en package node.js : https://www.npmjs.com/package/flixbus-api (Dan)
 
-Blablacar API en package node.js : https://www.npmjs.com/package/node-blablacar (Alexis)
+Blablacar API en package node.js : https://www.npmjs.com/package/node-blablacar (AlexisD)
 
 Liste d'API : 
 
