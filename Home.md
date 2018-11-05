@@ -11,6 +11,7 @@ Villes : https://rapidapi.com/andruxnet/api/World%20Cities (Idriss)
 YahooMétéo : https://rapidapi.com/dimashirokov/api/YahooWeatherAPI (AlexisD)
 
 A priori ni Booking, ni Airbnb, ni Hostelworld ne fonctionneront... Voir autre. (Maryse)
+https://developer.trivago.com/
 
 Info villes : https://rapidapi.com/wirefreethought/api/GeoDB%20Cities (Idriss)
 
