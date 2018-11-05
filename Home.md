@@ -7,6 +7,8 @@ https://rapidapi.com/andruxnet/api/World%20Cities
 https://rapidapi.com/dimashirokov/api/YahooWeatherAPI
 https://rapidapi.com/wirefreethought/api/GeoDB%20Cities
 
+Flixbus API en package node.js : https://www.npmjs.com/package/flixbus-api
+
 Liste d'API : 
 
 https://blog.rapidapi.com/most-popular-apis/
