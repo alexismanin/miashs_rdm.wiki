@@ -8,6 +8,7 @@ https://rapidapi.com/dimashirokov/api/YahooWeatherAPI
 https://rapidapi.com/wirefreethought/api/GeoDB%20Cities
 
 Flixbus API en package node.js : https://www.npmjs.com/package/flixbus-api
+Blablacar API en package node.js : https://www.npmjs.com/package/node-blablacar
 
 Liste d'API : 
 
