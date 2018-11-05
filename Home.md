@@ -4,21 +4,21 @@ Nom : RDM-Advisor
 
 Voici la liste des liens d'API :
 
-Skyscanner (vols) : https://rapidapi.com/skyscanner/api/Skyscanner%20Flight%20Search
+Skyscanner (vols) : https://rapidapi.com/skyscanner/api/Skyscanner%20Flight%20Search (Idriss)
 
-Villes : https://rapidapi.com/andruxnet/api/World%20Cities
+Villes : https://rapidapi.com/andruxnet/api/World%20Cities (Idriss)
 
-YahooMétéo : https://rapidapi.com/dimashirokov/api/YahooWeatherAPI
+YahooMétéo : https://rapidapi.com/dimashirokov/api/YahooWeatherAPI (Alexis)
 
-Booking (hébergement) : https://developers.booking.com/api/index.html
+Booking (hébergement) : https://developers.booking.com/api/index.html (Maryse)
 
-Info villes : https://rapidapi.com/wirefreethought/api/GeoDB%20Cities
+Info villes : https://rapidapi.com/wirefreethought/api/GeoDB%20Cities (Idriss)
 
-Trip Advisor : https://developer-tripadvisor.com/content-api/
+Trip Advisor : https://developer-tripadvisor.com/content-api/ (Alexis)
 
-Flixbus API en package node.js : https://www.npmjs.com/package/flixbus-api
+Flixbus API en package node.js : https://www.npmjs.com/package/flixbus-api (Dan)
 
-Blablacar API en package node.js : https://www.npmjs.com/package/node-blablacar
+Blablacar API en package node.js : https://www.npmjs.com/package/node-blablacar (Alexis)
 
 Liste d'API : 
 
