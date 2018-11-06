@@ -2,6 +2,8 @@ Welcome to the miashs_rdm wiki!
 
 Nom : RDM-Advisor
 
+Accès app: https://miashs-rdm.herokuapp.com/
+
 Voici la liste des liens d'API :
 
 Skyscanner (vols) : https://rapidapi.com/skyscanner/api/Skyscanner%20Flight%20Search (Idriss)
